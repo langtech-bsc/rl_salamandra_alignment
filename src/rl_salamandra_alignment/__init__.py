@@ -1,6 +1,6 @@
 """Top-level package for RL - Salamandra Alignment."""
 
-__author__ = """Luis Antonio Vasquez Reina @ Language Technologies Laboratory - BSC"""
+__author__ = """Luis Antonio Vasquez Reina @ AI Institute - BSC"""
 __email__ = 'luis.vasquez@bsc.es'
 __version__ = '0.1.0'
 
