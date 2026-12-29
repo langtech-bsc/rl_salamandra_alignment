@@ -8,10 +8,10 @@ version = "0.1.0"
 description = "Aligning Salamandra Models using Reinforcement Learning"
 readme = "README.rst"
 authors = [
-  {name = "Luis Antonio Vasquez Reina @ Language Technologies Laboratory - BSC", email = "luis.vasquez@bsc.es"}
+  {name = "Luis Antonio Vasquez Reina @ AI Institute - BSC", email = "luis.vasquez@bsc.es"}
 ]
 maintainers = [
-  {name = "Luis Antonio Vasquez Reina @ Language Technologies Laboratory - BSC", email = "luis.vasquez@bsc.es"}
+  {name = "Luis Antonio Vasquez Reina @ AI Institute - BSC", email = "luis.vasquez@bsc.es"}
 ]
 classifiers = [
 
