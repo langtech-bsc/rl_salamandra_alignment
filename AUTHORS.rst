@@ -5,9 +5,9 @@ Credits
 Development Lead
 ----------------
 
-* Language Technologies Laboratory - BSC
+* AI Institute - BSC
 
 Contributors
 ------------
 
-None yet. Why not be the first?
+* Luis Antonio Vasquez Reina 
