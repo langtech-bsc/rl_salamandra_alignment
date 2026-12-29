@@ -11,7 +11,7 @@ setup(
     packages=[],
     version='0.1.0',
     description='Aligning Salamandra Models using Reinforcement Learning ',
-    author='Luis Antonio Vaquez Reina @ Language Technologies Laboratory - BSC',
+    author='Luis Antonio Vaquez Reina @ AI Institute - BSC',
     license='Apache 2.0',
     author_email='luis.vasquez@bsc.es',
     url='https://github.com/langtech-bsc/rl_salamandra_alignment',
